@@ -3,7 +3,7 @@
 
 - 👨‍💻 All of my projects are available at [https://beyond-the-code-oishee.fullwhale32.chatgpt.site/](https://beyond-the-code-oishee.fullwhale32.chatgpt.site/)
 
-- 📫 How to reach me **oishee.biswas17@gmail.com**
+- 📫 How to reach me **abstract.6677@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
