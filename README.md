@@ -175,7 +175,6 @@ A few ideas and experiences I've explored. Visit my [portfolio](https://beyond-t
   <img width="49%" alt="GitHub streak" src="https://streak-stats.demolab.com?user=selenophile-67&theme=tokyonight&hide_border=true" />
 </p>
 
-<p align="center"><img width="50%" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=selenophile-67&layout=compact&theme=tokyonight&hide_border=true" /></p>
 
 <p align="center"><img width="100%" alt="Contribution activity" src="https://github-readme-activity-graph.vercel.app/graph?username=selenophile-67&theme=tokyo-night&hide_border=true&area=true" /></p>
 
