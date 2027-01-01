@@ -179,7 +179,19 @@ A few ideas and experiences I've explored. Visit my [portfolio](https://beyond-t
 
 <p align="center"><img width="100%" alt="Contribution activity" src="https://github-readme-activity-graph.vercel.app/graph?username=selenophile-67&theme=tokyo-night&hide_border=true&area=true" /></p>
 
-<!-- To add a contribution snake, set up the GitHub Actions SVG generator first. -->
+<h3 align="center">🐍 My Contribution Snake</h3>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/selenophile-67/selenophile-67/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/selenophile-67/selenophile-67/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake"
+      src="https://raw.githubusercontent.com/selenophile-67/selenophile-67/output/github-contribution-grid-snake.svg"
+      width="100%" />
+  </picture>
+</p>
 
 ---
 
