@@ -171,7 +171,7 @@ A few ideas and experiences I've explored. Visit my [portfolio](https://beyond-t
 ## 📊 GitHub Activity
 
 <p align="center">
-  <img width="49%" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=selenophile-67&show_icons=true&theme=tokyonight&hide_border=true" />
+  
   <img width="49%" alt="GitHub streak" src="https://streak-stats.demolab.com?user=selenophile-67&theme=tokyonight&hide_border=true" />
 </p>
 
