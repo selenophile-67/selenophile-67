@@ -25,12 +25,12 @@
 
 ## 🌌 About Me
 
-I'm **Oishee Biswas**, a first-year **B.Tech Computer Science/IT student at Kalinga Institute of Industrial Technology (KIIT)**. I enjoy creating web experiences, exploring artificial intelligence, experimenting with software ideas, and learning through hands-on projects and hackathons.
+I'm **Oishee Biswas**, a first-year **B.Tech Computer Science/IT student at Kalinga Institute of Industrial Technology (KIIT)**. I enjoy creating web experiences, exploring artificial intelligence, experimenting with software ideas and learning through hands-on projects and hackathons.
 
-- 💻 **Focus:** Web Development → Frontend Development → Java → Full Stack Development
-- 🤖 **Interests:** AI-powered applications, creative interfaces, problem solving, and emerging technologies
-- 🏆 **Learning by doing:** Hackathons, internships, coding challenges, and independent projects
-- 🤝 **Open to:** Remote internships, collaborative projects, and flexible work opportunities
+- 💻 **Focus:** Web Development → Frontend Development → App Development → Full Stack Development
+- 🤖 **Interests:** AI-powered applications, creative interfaces, problem solving and emerging technologies
+- 🏆 **Learning by doing:** Hackathons, internships, coding challenges and independent projects
+- 🤝 **Open to:** Remote internships, collaborative projects and flexible work opportunities
 - 🌠 **Portfolio:** [Beyond the Code — My Digital Universe](https://beyond-the-code-oishee.fullwhale32.chatgpt.site/)
 
 > **Curiosity is my compass. Creativity is my fuel. Code is my canvas.**
