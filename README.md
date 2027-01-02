@@ -92,8 +92,8 @@ A few ideas and experiences I've explored. Visit my [portfolio](https://beyond-t
 | 🧭 **AlgoPath** | Holocron 2026 · Hackathon project | [Repo](https://github.com/selenophile-67/AlgoPath) |
 | 🎮 **The Last Alibi** | Interactive mystery game submitted to AI Vibeathon | [Live demo](https://the-last-alibi.ai.studio/) |
 | 🏥 **TriageTrack** | ER and urgent-care decision support prototype | [Repo](https://github.com/selenophile-67/TriageTrack) |
-| 🌾 **AgriPulse** | Smart agriculture, IoT and AI platform concept | [Repo](https://beyond-the-code-oishee.fullwhale32.chatgpt.site/) |
-| 🍽️ **TasteBuds** | Zomato-inspired food discovery frontend | [Repo](https://github.com/selenophile-67?tab=repositories) |
+| 🌾 **AgriPulse** | Smart agriculture, IoT and AI platform concept | [Repo](https://github.com/selenophile-67/AgriPulse) |
+| 🍽️ **TasteBuds** | Zomato-inspired food discovery frontend | [Live demo](https://tastebuds-zomato-clone.lovable.app/) |
 
 <details>
 <summary><b>🌠 More projects in my universe</b></summary>
