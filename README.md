@@ -40,10 +40,10 @@ I'm **Oishee Biswas**, a first-year **B.Tech Computer Science student at Kalinga
 ```yaml
 name: Oishee Biswas
 alias: Selenophile
-education: B.Tech | Computer Science / IT
+education: B.Tech | Computer Science 
 university: KIIT
 interests:
-  - Web Development & Creative UI
+  - Web Development & Creative UI/UX
   - Java & Problem Solving
   - AI-powered Applications
   - Software & Game Development
