@@ -25,7 +25,7 @@
 
 ## 🌌 About Me
 
-I'm **Oishee Biswas**, a first-year **B.Tech Computer Science/IT student at Kalinga Institute of Industrial Technology (KIIT)**. I enjoy creating web experiences, exploring artificial intelligence, experimenting with software ideas and learning through hands-on projects and hackathons.
+I'm **Oishee Biswas**, a first-year **B.Tech Computer Science student at Kalinga Institute of Industrial Technology (KIIT)**. I enjoy creating web experiences, exploring artificial intelligence, experimenting with software ideas and learning through hands-on projects and hackathons.
 
 - 💻 **Focus:** Web Development → Frontend Development → App Development → Full Stack Development
 - 🤖 **Interests:** AI-powered applications, creative interfaces, problem solving and emerging technologies
