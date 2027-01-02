@@ -88,12 +88,12 @@ A few ideas and experiences I've explored. Visit my [portfolio](https://beyond-t
 |:--|:--|:--|
 | 🪐 **Neptunians** | NASA Space Apps 2026 · Exoplanet discovery and comparison | [Live demo](https://neptunians-exoplanet.ai.studio/) |
 | 🧠 **NEXUS-INTEL** | Bifrost Global AI Hackathon · Tavily-powered research agent | [Live demo](https://nexus-intel-deep-learning.ai.studio/) |
-| 🎬 **Pixel** | Netflix-inspired streaming interface | [Repositories](https://github.com/selenophile-67?tab=repositories) |
-| 🧭 **AlgoPath** | Holocron 2026 · Hackathon project | [Portfolio](https://beyond-the-code-oishee.fullwhale32.chatgpt.site/) |
-| 🎮 **The Last Alibi** | Interactive mystery game submitted to AI Vibeathon | [Portfolio](https://beyond-the-code-oishee.fullwhale32.chatgpt.site/) |
-| 🏥 **TriageTrack** | ER and urgent-care decision support prototype | [Portfolio](https://beyond-the-code-oishee.fullwhale32.chatgpt.site/) |
-| 🌾 **AgriPulse** | Smart agriculture, IoT and AI platform concept | [Portfolio](https://beyond-the-code-oishee.fullwhale32.chatgpt.site/) |
-| 🍽️ **TasteBuds** | Zomato-inspired food discovery frontend | [Repositories](https://github.com/selenophile-67?tab=repositories) |
+| 🎬 **Pixel** | Netflix-inspired streaming interface | [Live demo](https://pixel-universe.lovable.app/) |
+| 🧭 **AlgoPath** | Holocron 2026 · Hackathon project | [Repo](https://github.com/selenophile-67/AlgoPath) |
+| 🎮 **The Last Alibi** | Interactive mystery game submitted to AI Vibeathon | [Live demo](https://the-last-alibi.ai.studio/) |
+| 🏥 **TriageTrack** | ER and urgent-care decision support prototype | [Repo](https://github.com/selenophile-67/TriageTrack) |
+| 🌾 **AgriPulse** | Smart agriculture, IoT and AI platform concept | [Repo](https://beyond-the-code-oishee.fullwhale32.chatgpt.site/) |
+| 🍽️ **TasteBuds** | Zomato-inspired food discovery frontend | [Repo](https://github.com/selenophile-67?tab=repositories) |
 
 <details>
 <summary><b>🌠 More projects in my universe</b></summary>
